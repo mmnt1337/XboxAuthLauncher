@@ -1,0 +1,12 @@
+# Publish only the project and its documentation.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/README.ru.md
+!/source/
+/source/*
+!/source/*.cs
+!/source/*.csproj
+!/source/packages.lock.json
+!/source/build.ps1
