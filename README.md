@@ -4,6 +4,8 @@
 
 A small Windows launcher for Microsoft/Xbox sign-in and starting games that use a compatible Online-Fix configuration. Originally made for PAYDAY 3. English and Russian interface.
 
+VirusTotal: [scan report for v0.4.1](https://www.virustotal.com/gui/file/0d9058360cf37ad327d8f7f9eba05ca61c85960f39e3ced91465c1cef0305013).
+
 ## Run
 
 Requires Windows x64, [.NET 10 Desktop Runtime (x64)](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) and [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/).
